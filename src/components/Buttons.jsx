@@ -1,10 +1,8 @@
 import React from 'react'
 
-const buttons = () => {
+const buttons = ({onClickHandler, value, title}) => {
     return (
-        <div>
-        
-        </div>
+        <button onClick={onClickHandler} value={value} className='btns'>{title}</button>
     )
 }
 
